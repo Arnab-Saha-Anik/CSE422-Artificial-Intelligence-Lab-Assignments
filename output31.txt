@@ -1,0 +1,2 @@
+Best gene sequence generated: GTAC
+Utility score: -51

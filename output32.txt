@@ -1,0 +1,4 @@
+No
+With special nucleotide
+Best gene sequence generated: SACGT,
+Utility score: -94.65
